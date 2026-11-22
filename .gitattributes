@@ -1,0 +1,10 @@
+# Normalize text line endings in the repo (stored as LF)
+* text=auto
+
+# Shell scripts MUST stay LF, or they break on Linux/macOS with a
+# "bad interpreter: ...^M" error.
+*.sh text eol=lf
+
+# Never apply line-ending conversion to binaries (would corrupt them)
+*.bin binary
+*.elf binary

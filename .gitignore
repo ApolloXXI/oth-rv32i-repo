@@ -1,0 +1,21 @@
+rv32i
+debug
+test
+test_bus
+
+# build artifacts
+*.elf
+*.o
+a.out
+*.log
+
+# IDE / stray build trees
+.idea/
+cmake-build-debug/
+RISCV_Emulator/
+
+# scratch hello-world artifacts
+hello.bin
+hello.elf
+hello.o
+hello.s
