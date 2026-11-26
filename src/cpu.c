@@ -123,8 +123,6 @@ void execute_load(CPU *cpu, uint32_t instruction) {
     uint32_t data;
 
     switch (funct3) {
-        // todo@RV32I_5 ticket
-        
         case 0x0: // LB (Load Byte - 8 bits)
             data = bus_read(&cpu->bus, target_addr, 8);
             cpu->regs[rd] = (int32_t)(int8_t)data;

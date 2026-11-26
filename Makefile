@@ -11,7 +11,7 @@ test_srcs := $(filter-out src/$(emulator).c,$(wildcard src/*.c))
 
 
 run:
-	@printf "TODO: generate file rv32i using the right compile flags and targets, creating an executable as a result\n"
+	@printf "Building rv32i...\n"
 	gcc $(CFLAGS) $(run_packages) $(all_srcs) -o $(emulator) $(run_libs)
 	@printf "Done\n"
 

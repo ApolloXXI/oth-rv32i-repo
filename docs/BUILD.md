@@ -5,8 +5,8 @@
 - **CMake** 3.20+
 - **C compiler** (MSVC, GCC, or Clang)
 - **RISC-V toolchain** (`riscv-none-elf-gcc`) — xPack GCC 15.2.0 recommended.
-  Install it and add its `bin/` to PATH, or the build script falls back to
-  `C:/riscv-toolchain/xpack-riscv-none-elf-gcc-15.2.0-1/bin`.
+  Install it and add its `bin/` to PATH, or set `RISCV_TOOLCHAIN` to the
+  toolchain folder (the build script then adds `$RISCV_TOOLCHAIN/bin`).
 - **SDL3** is fetched automatically by CMake (no manual install needed).
 
 ---

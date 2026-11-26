@@ -11,8 +11,7 @@ uint32_t bus_read(Bus *bus, uint32_t addr, uint32_t size) {
         return uart_read(&bus->uart, addr, true);
     }
 
-    // TODO
-    // We need to add a 'else if' here later to intercept UART/Terminal addresses
+    // Unmapped address
     return 0;
 }
 

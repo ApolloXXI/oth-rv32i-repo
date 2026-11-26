@@ -6,10 +6,11 @@ set -euo pipefail
 SRC="${1:?usage: build-program.sh <file.c|file.s>}"
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
 
-# Find the RISC-V compiler: use PATH, else fall back to the local xPack install.
+# Find the RISC-V compiler: use PATH, else the toolchain folder in $RISCV_TOOLCHAIN.
 GCC=riscv-none-elf-gcc
-command -v $GCC >/dev/null ||
-    export PATH="$PATH:/c/riscv-toolchain/xpack-riscv-none-elf-gcc-15.2.0-1/bin"
+if ! command -v $GCC >/dev/null && [ -n "${RISCV_TOOLCHAIN:-}" ]; then
+    export PATH="$PATH:$RISCV_TOOLCHAIN/bin"
+fi
 command -v $GCC >/dev/null ||
     { echo "RISC-V toolchain not found - add its bin/ folder to your PATH"; exit 1; }
 
