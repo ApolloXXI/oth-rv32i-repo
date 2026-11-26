@@ -8,6 +8,8 @@ An emulator for the RISC-V RV32I base instruction set, written in C. It runs
 real programs compiled from C or assembly, including small games, and shows
 their output in an SDL3 window.
 
+![The raycaster running on the emulator](docs/raycaster.gif)
+
 ## Features
 
 - **Full RV32I base instruction set**, decoded and executed instruction by instruction
